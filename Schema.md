@@ -11,8 +11,8 @@
 |      role      |  String  |              Nullable              |
 |       pfp      |  String  |              Nullable              |
 |     resume     |  String  |              Nullable              |
-|      likes     |  array[] |   contains all of a users "Like"s  |
-|    requests    |  array[] | contains all of a users "Request"s |
+|      likes     |  array[] |   Contains all of a users "Like"s  |
+|    requests    |  array[] | Contains all of a users "Request"s |
 
 ## Request
 
