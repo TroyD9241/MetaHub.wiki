@@ -1,0 +1,39 @@
+# MetaHub
+
+## Routes 
+### ***Users***
+`/users`
+-	**POST**
+	-	create a new `user`
+	
+`/users/:id`
+-	**GET**
+	-	`User` profile
+		- *If* the the `user` ***is*** logged-in	retrieve account information.
+			- *If* the `user` is ***not*** logged-in display modal to sign-in or register.   
+-	**PATCH**
+	-	`Users` are allowed to edit their profile information.
+
+- **DELETE** 
+	- Allows *a* `user` to delete their profile.
+		- *Potentially deactivation as well*
+
+`/users/:id/requests`
+- **GET**
+	-	Will allow `users` to see all of their published requests
+		-	Landing page will have filters & pagination.
+-	**POST** 
+	-	Will allows `users` to create a new request.
+		-	This request form will be displayed as a modal on the landing page.
+
+`/users/:id/likes`
+-	**GET** 
+	-	Will allow `users` to see all of their liked posts/ideas.
+		-	Landing page will be the same as `/requests` 
+### ***Requests***
+`/requests`
+-	**GET** 
+	-	Will retrieve all requests in the database.
+		-	Will implement pagination 
+		-	Will implement filtering `Not sure at this time how`.
+- ****
