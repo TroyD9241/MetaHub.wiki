@@ -22,9 +22,6 @@
 - **GET**
 	-	Will allow `users` to see all of their published requests
 		-	Landing page will have filters & pagination.
--	**POST** 
-	-	Will allows `users` to create a new request.
-		-	This request form will be displayed as a modal on the landing page.
 
 `/users/:id/likes`
 -	**GET** 
@@ -36,4 +33,14 @@
 	-	Will retrieve all requests in the database.
 		-	Will implement pagination 
 		-	Will implement filtering `Not sure at this time how`.
-- ****
+- **POST**
+	- Will create a new request in the database.
+		- Modal form?
+
+`/requests/:id`
+-	**GET**
+	-	Get a single request based on its id 
+- **PATCH**
+	- Allowing editing ?*
+	### ** No deletion 
+
