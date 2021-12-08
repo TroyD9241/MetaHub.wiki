@@ -27,6 +27,15 @@
 -	**GET** 
 	-	Will allow `users` to see all of their liked posts/ideas.
 		-	Landing page will be the same as `/requests` 
+- **POST** 
+	- Will allow `users` to *like* a request
+		- frontend will be something simple like a thumb up or +1.
+		- 
+`/users/:id/likes/:id`
+- **DELETE**
+	- Will allow `users` to remove their like.
+		- Again will be something relatively simple like thumb down or +1
+			- **Likes** can not go below zero.
 ### ***Requests***
 `/requests`
 -	**GET** 
