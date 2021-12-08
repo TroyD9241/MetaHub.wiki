@@ -17,6 +17,7 @@
 - **DELETE** 
 	- Allows *a* `user` to delete their profile.
 		- *Potentially deactivation as well*
+                - *Deletion does not remove a `request` or a `like`.*
 
 `/users/:id/requests`
 - **GET**
